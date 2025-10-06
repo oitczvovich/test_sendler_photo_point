@@ -104,6 +104,7 @@ uv run --with uvicorn uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 Приложение будет доступно по адресу: http://localhost:8000
+Так же можно воспользоваться: http://localhost:8000/docs 
 
 ## 📚 API Endpoints
 
